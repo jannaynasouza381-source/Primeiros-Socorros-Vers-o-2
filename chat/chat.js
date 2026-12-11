@@ -6,7 +6,7 @@ storageBucket: "SEU_PROJETO.firebasestorage.app",
 messagingSenderId: "SEU_IDENTIFICADOR",
 appId: "SEU_APP_ID"
 };
-const chaveRecaptcha = "SUA_CHAVE_DE_SITE_RECAPTCHA";
+const chaveRecaptcha = "6Ldqk0QuAAAAAJp4jwUXz9Sdc5e3QMu7M7NRvemP";
 let conversa;
 let carregado = false;
 let appCheck;
