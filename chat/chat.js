@@ -1,10 +1,10 @@
 const firebaseConfig = {
-apiKey: "SUA_CHAVE_FIREBASE",
-authDomain: "SEU_PROJETO.firebaseapp.com",
-projectId: "SEU_PROJETO",
-storageBucket: "SEU_PROJETO.firebasestorage.app",
-messagingSenderId: "SEU_IDENTIFICADOR",
-appId: "SEU_APP_ID"
+  apiKey: "AIzaSyCTFyuZg_C5b98H1GwVOr3cVsP1eBOgnVw",
+  authDomain: "primeiros-socorros-eef5d.firebaseapp.com",
+  projectId: "primeiros-socorros-eef5d",
+  storageBucket: "primeiros-socorros-eef5d.firebasestorage.app",
+  messagingSenderId: "642814215077",
+  appId: "1:642814215077:web:41a1470ea404540f8fde4c"
 };
 const chaveRecaptcha = "6Ldqk0QuAAAAAJp4jwUXz9Sdc5e3QMu7M7NRvemP";
 let conversa;
